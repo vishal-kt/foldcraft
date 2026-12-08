@@ -1,0 +1,6 @@
+{
+  "name": "Foldcraft",
+  "description": "Foldcraft — Brand & Visual Storytelling creative studio shaping visual narratives, one pixel at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
